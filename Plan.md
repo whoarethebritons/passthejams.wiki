@@ -1,12 +1,12 @@
 # Front End
 
 * Library Manage
-* * Separate Libaries
+* * Separate Libraries
 * Don't get rid of notification
 * No orange customization
 * One thumb navigation (left or right)
 * Menu
-* Air getures
+* Air gestures
 * Ok Google
 
 # Back End
