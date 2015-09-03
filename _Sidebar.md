@@ -1,7 +1,7 @@
 # Home
 ## Plan
 * Front End
-  * stuff
+  * [Library Manage](Library Manage)
 * Back End
   * Things
   * Settings
