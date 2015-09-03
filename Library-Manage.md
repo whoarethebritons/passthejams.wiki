@@ -1,0 +1,1 @@
+Be able to sort music by different categories such as genre, artist, album, title
