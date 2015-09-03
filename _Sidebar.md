@@ -7,8 +7,13 @@
   * [Customization](Customization)
   * [Tabs](Tabs)
   * [One-thumb Navigation](One-thumb Navigation)
+  * [Menu](Menu)
 * Back End
-  * Things
+  * [Shuffle](Shuffle)
+  * [Pass the jam](Pass the jam)
+  * [Bluetooth](Bluetooth)
   * Settings
-    * Colors
-    * [Herp](Derp)
+    * [Account](Account)
+    * [Availability](Availability)
+    * [Library](Library)
+    * [Customize](Customize)
