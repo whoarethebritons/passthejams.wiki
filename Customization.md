@@ -1,0 +1,1 @@
+Change the main and accent colors of the app as well was what tabs to be viewable when managing your library.
