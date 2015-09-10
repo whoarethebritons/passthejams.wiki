@@ -1,0 +1,1 @@
+If the user does not explicitly close the application you have the option to press play and continue where you were.
