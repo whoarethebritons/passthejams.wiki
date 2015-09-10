@@ -1,0 +1,1 @@
+Have all the basic tools to play a song, add to a playlist, search a song, and sort the library all easily able to be accessed with just using your thumb.
