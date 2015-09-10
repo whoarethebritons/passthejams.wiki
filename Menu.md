@@ -1,0 +1,1 @@
+Easy to navigate menu where items are in categories to easily find them.
