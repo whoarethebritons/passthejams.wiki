@@ -1,0 +1,1 @@
+Toggle whether to displays Google music, Last.fm, and local music as either separate libraries or a combination of them.
