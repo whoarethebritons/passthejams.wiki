@@ -1,0 +1,1 @@
+Be able to link a Google and/or Last.fm account to access those libraries.
