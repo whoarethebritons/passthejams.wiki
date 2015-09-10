@@ -1,0 +1,1 @@
+Have the option to combine different sources of music into a unified or separate libraries.
